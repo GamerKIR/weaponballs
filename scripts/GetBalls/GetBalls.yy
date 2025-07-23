@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GetBalls",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GetBalls",
+  "parent":{
+    "name":"Скрипты",
+    "path":"folders/Скрипты.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

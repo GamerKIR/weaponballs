@@ -1,0 +1,1 @@
+damageafterhit = 0
